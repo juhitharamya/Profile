@@ -1,0 +1,17 @@
+[
+  {
+    "title": "T-Guide AI",
+    "tech": "Python, NLP",
+    "description": "AI-powered tourism guide for multilingual travel assistance."
+  },
+  {
+    "title": "Railway Maintenance System",
+    "tech": "HTML, CSS, JS",
+    "description": "Web-based railway data tracking and analysis system."
+  },
+  {
+    "title": "Student Performance Prediction",
+    "tech": "Machine Learning",
+    "description": "ML model predicting student grades based on study patterns."
+  }
+]

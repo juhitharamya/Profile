@@ -1,0 +1,9 @@
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+
+  .skills, .timeline {
+    padding: 20px;
+  }
+}
